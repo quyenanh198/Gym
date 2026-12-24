@@ -58,4 +58,8 @@ Với người mới tập tại nhà, có thể quay một Incline Push-Up từ
 
 **Ôn tập.** Cơ ngực bé bám vào mốc nào của bả vai? Khi thực hiện pha “plus” với khuỷu giữ nguyên góc, chuyển động thêm là gì? Kết cục nào giúp đánh giá cơ ngực lớn tăng kích thước sau tám tuần? Đáp án là mỏm quạ, đưa bả vai ra trước và phép đo kích thước cơ trước–sau, chẳng hạn độ dày qua siêu âm. [OpenStax, cơ đai vai và chi trên](https://openstax.org/books/anatomy-and-physiology/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs) [Kang và cộng sự, tổng quan Push-Up Plus](https://pubmed.ncbi.nlm.nih.gov/31584855/) [Kikuchi và Nakazato, Bench Press và Push-Up tải thấp](https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864/)
 
+## 6.6. Bài đọc video cho người tập và HLV
+
+Quay một lần chống đẩy nhìn từ bên, đánh dấu khung hình khi khuỷu đã duỗi, rồi xem pha đưa bả vai ra trước. So sánh hai khung cuối bằng vị trí ngực so với bàn tay và hướng bả vai so với lồng ngực. Nếu cần, quay lại từ sau chếch. Hai góc quay giúp người tập mô tả pha “plus” mà vẫn theo dõi được góc khuỷu. Ghi riêng thay đổi tư thế tay kê cao, vì thay đổi mặt đỡ cũng làm thay đổi thiết lập của bài. [Kang và cộng sự, Push-Up Plus](https://pubmed.ncbi.nlm.nih.gov/31584855/)
+
 [Trở về mục lục](README.md)
