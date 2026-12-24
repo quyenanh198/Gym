@@ -67,4 +67,10 @@ Bảng dùng làm công cụ chỉnh kỹ thuật theo từng nhiệm vụ. Khi 
 
 **Ôn tập.** Cơ nào trong tứ đầu đi qua hông? Vì sao gập gối có thể thay đổi chiều dài cơ bụng chân trong Calf Raise? Copenhagen Adduction cung cấp dữ liệu đo chức năng nào trong thử nghiệm cầu thủ trẻ? Đáp án là cơ thẳng đùi; cơ bụng chân đi qua gối và cổ chân; và sức mạnh khép hông lệch tâm. [OpenStax, cơ vùng chậu và chi dưới](https://openstax.org/books/anatomy-and-physiology/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs) [Kinoshita và cộng sự, Calf Raise đứng và ngồi](https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835/) [Harøy và cộng sự, Copenhagen Adduction](https://pubmed.ncbi.nlm.nih.gov/28806100/)
 
+## 10.6. Chọn biến thể và ghi chép theo mục tiêu
+
+Nếu mục tiêu hôm nay là học duỗi gối trên máy, ghi nấc ghế và điểm bắt đầu của đệm Leg Extension. Nếu mục tiêu là so sánh độ sâu squat, giữ cách đặt chân và vị trí thanh rồi thay đổi một mốc độ sâu đã thống nhất. Nếu muốn theo dõi Calf Raise, ghi rõ đứng hay ngồi, góc gối và mốc hạ gót. Cùng một số rep ở hai biến thể có thể đại diện cho hai nhiệm vụ khác nhau, nên mỗi biến thể cần dòng nhật ký riêng. [Kinoshita và cộng sự, Leg Extension](https://pmc.ncbi.nlm.nih.gov/articles/PMC13215645/) · [Kubo và cộng sự, độ sâu squat](https://pubmed.ncbi.nlm.nih.gov/31230110/) · [Kinoshita và cộng sự, Calf Raise](https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835/)
+
+Với HLV, một cách kiểm tra buổi học là yêu cầu học viên gọi tên hai đoạn xương thay đổi góc, rồi xác định cơ đi qua khớp. Ví dụ, khi cẳng chân tiến về phía trước so với bàn chân đang đặt trên sàn, hãy ghi lại chuyển động ở cổ chân bên cạnh chuyển động hông và gối. Khi tập gập gối ngồi, hãy chỉ vào góc hông được giữ trong thiết lập máy và giải thích vì sao nó xuất hiện trong phương pháp nghiên cứu. [OpenStax, động tác khớp](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements) · [Maeo và cộng sự, Leg Curl](https://pmc.ncbi.nlm.nih.gov/articles/PMC7969179/)
+
 [Trở về mục lục](README.md)
