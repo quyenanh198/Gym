@@ -75,7 +75,7 @@ Mỗi hồ sơ có tên Việt và Anh, cơ chính và hỗ trợ, thiết bị,
 - **Phần I – Nền tảng**
   1. [Từ sợi cơ đến chuyển động](chuong-01-tu-soi-co-den-chuyen-dong.md)
   2. [Các mặt phẳng và động tác khớp](chuong-02-mat-phang-va-dong-tac-khop.md)
-  3. Cơ chính, cơ hỗ trợ và cơ ổn định
+  3. [Cơ chính, cơ hỗ trợ và cơ ổn định](chuong-03-co-chinh-ho-tro-on-dinh.md)
   4. Cơ sinh học cho người tập
   5. Cách định lượng một buổi tập
 - **Phần II – Atlas cơ bắp và bài tập theo nhóm cơ**
