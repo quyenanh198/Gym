@@ -77,7 +77,7 @@ Mỗi hồ sơ có tên Việt và Anh, cơ chính và hỗ trợ, thiết bị,
   2. [Các mặt phẳng và động tác khớp](chuong-02-mat-phang-va-dong-tac-khop.md)
   3. [Cơ chính, cơ hỗ trợ và cơ ổn định](chuong-03-co-chinh-ho-tro-on-dinh.md)
   4. [Cơ sinh học cho người tập](chuong-04-co-sinh-hoc-cho-nguoi-tap.md)
-  5. Cách định lượng một buổi tập
+  5. [Cách định lượng một buổi tập](chuong-05-dinh-luong-buoi-tap.md)
 - **Phần II – Atlas cơ bắp và bài tập theo nhóm cơ**
   6. Ngực và cơ răng trước
   7. Lưng và xương bả vai
