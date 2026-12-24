@@ -80,7 +80,7 @@ Mỗi hồ sơ có tên Việt và Anh, cơ chính và hỗ trợ, thiết bị,
   5. [Cách định lượng một buổi tập](chuong-05-dinh-luong-buoi-tap.md)
 - **Phần II – Atlas cơ bắp và bài tập theo nhóm cơ**
   6. [Ngực và cơ răng trước](chuong-06-nguc-va-co-rang-truoc.md)
-  7. Lưng và xương bả vai
+  7. [Lưng và xương bả vai](chuong-07-lung-va-xuong-ba-vai.md)
   8. Vai và chóp xoay
   9. Cánh tay và cẳng tay
   10. Chân và mông
