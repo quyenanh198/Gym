@@ -83,7 +83,7 @@ Mỗi hồ sơ có tên Việt và Anh, cơ chính và hỗ trợ, thiết bị,
   7. [Lưng và xương bả vai](chuong-07-lung-va-xuong-ba-vai.md)
   8. [Vai và chóp xoay](chuong-08-vai-va-chop-xoay.md)
   9. [Cánh tay và cẳng tay](chuong-09-canh-tay-va-cang-tay.md)
-  10. Chân và mông
+  10. [Chân và mông](chuong-10-chan-va-mong.md)
   11. Thân giữa
   12. Cổ và tải lên vùng cẳng tay
 - **Phần III – Kỹ thuật bài tập chi tiết**
