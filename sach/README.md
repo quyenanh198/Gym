@@ -1,4 +1,4 @@
-﻿# Giải Phẫu Cơ Bắp Trong Gym 101
+# Giải Phẫu Cơ Bắp Trong Gym 101
 ## Hiểu Cơ – Tập Đúng – Tiến Bộ An Toàn
 
 ## 1. Dàn ý chi tiết toàn sách
@@ -74,7 +74,7 @@ Mỗi hồ sơ có tên Việt và Anh, cơ chính và hỗ trợ, thiết bị,
 - [Lời nói đầu](loi-noi-dau.md)
 - **Phần I – Nền tảng**
   1. [Từ sợi cơ đến chuyển động](chuong-01-tu-soi-co-den-chuyen-dong.md)
-  2. Các mặt phẳng và động tác khớp
+  2. [Các mặt phẳng và động tác khớp](chuong-02-mat-phang-va-dong-tac-khop.md)
   3. Cơ chính, cơ hỗ trợ và cơ ổn định
   4. Cơ sinh học cho người tập
   5. Cách định lượng một buổi tập
